@@ -2,11 +2,11 @@
 
 ## Project Overview
 
-I used SQL and SQLite in DBeaver to analyze the Chinook music store database. The goal was to examine business performance by looking at sales across different countries, employee sales, invoice dates, music genres, and average invoice amounts.
+I SQLite in DBeaver to analyze the Chinook database that we used in a past assignment. My goal was to examine business performance by looking at sales across different countries, employee sales, invoice dates, music genres, and average invoice amounts.
 
 ## Motivating Question
 
-How can sales data help evaluate the overall business performance of the Chinook music store?
+How can SQL be utilized to extract valuable insights from a dataset? SQL can used to filter down large datasets using different functions in order to understand the data better and make decisions based on the data.
 
 ## Dataset Description
 
